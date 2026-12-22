@@ -1,0 +1,7 @@
+# Unreal Engine generated folders
+Saved/
+Intermediate/
+DerivedDataCache/
+Binaries/
+.vs/
+*.sln
