@@ -1,7 +1,7 @@
 # VAULT-7 (ZombieGame)
 
 Third-person zombie shooter made in **Unreal Engine 5.7**. All game logic is **Blueprints** (no C++).
-Semester project: a small, complete game with a main menu, a pause menu, a HUD, two enemy types plus a boss driven by Behavior Trees,
+Semester project: a small, complete game with a main menu, a pause menu, HUD-less play (a classic HUD can be switched on), two enemy types plus a boss driven by Behavior Trees,
 weapons, a key-card puzzle, a hidden room, and victory / game-over screens.
 
 ## Story and goal
@@ -19,16 +19,20 @@ door, destroy Patient Zero in the lower block and leave through the green door.
 | Defeat | health reaches zero -> death animation -> **YOU DIED** screen with **RESTART** and **MAIN MENU** |
 | Pause | **Esc** or **P** during the mission: **RESUME**, **MAIN MENU**, **QUIT** |
 
-## HUD
+## No HUD by design
 
-| Corner | Shows |
+The game is played **without a HUD**: no bars and no counters on the screen. The player reads the state from the world.
+
+| Information | Where the player reads it |
 |---|---|
-| Top left | the current objective: find the key card -> open the red door -> destroy Patient Zero -> leave through the green door |
-| Bottom left | **HEALTH** and **STAMINA** bars |
-| Bottom right | weapon name, rounds in the magazine / spare magazines, and the item counts: Medkit [H], Flashbang [G], Drink [Q] |
-| Centre | the aim dot (only while aiming): it marks where the shot lands |
+| Health | a red vignette at the screen edges when health is low |
+| Ammunition | the player counts the shots; spare magazines are carried in the pouches on the character |
+| Items | magazines, medkit bags and grenades are visible on the character's body; hold **Tab** to inspect them |
+| Progress | short messages at the doors and pickups ("Locked. Security chief's key card required.", "Access granted.") |
+| Aim | a small dot, only while aiming: it marks where the shot lands |
 
-Low health also shows as a red vignette at the screen edges.
+A classic HUD (health and stamina bars, weapon and ammunition, item counts, the current objective) is built as `WBP_HUD` and is
+**off by default**. To see it, open `BP_Operator`, Class Defaults, category **UI**, and tick **Show HUD**.
 
 Optional: shoot the orange crate on top of the cube stack (from a few steps back, so the stack does not cover it) to open a
 hidden supply room; the rifle crate is in the south-east area.

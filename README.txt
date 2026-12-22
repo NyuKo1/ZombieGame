@@ -52,9 +52,10 @@ GAME FLOW
   starts in the menu.
 
 NOTES
-  - HUD: health and stamina, the current weapon with ammo, carried items and the current
-    objective. Low health also shows as a red screen vignette, and magazines / medkits / knife
-    are visible on the character's body.
+  - No HUD by design: low health shows as a red screen vignette, the player counts the rounds,
+    and magazines / medkits / knife are visible on the character's body (hold Tab to inspect).
+    A classic HUD (bars, ammo, item counts, objective) exists as WBP_HUD and is off by default:
+    open BP_Operator, Class Defaults, category UI, and tick "Show HUD" to turn it on.
   - The player starts in the elevator with a knife (key 4); the pistol crate is in the main hall,
     the rifle crate is in the south-east area.
   - The project is a Blueprint project, no compiling of C++ is needed.
