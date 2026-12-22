@@ -1,7 +1,7 @@
 # VAULT-7 (ZombieGame)
 
 Third-person zombie shooter made in **Unreal Engine 5.7**. All game logic is **Blueprints** (no C++).
-Semester project: a small, complete game with a main menu, a HUD, two enemy types plus a boss driven by Behavior Trees,
+Semester project: a small, complete game with a main menu, a pause menu, a HUD, two enemy types plus a boss driven by Behavior Trees,
 weapons, a key-card puzzle, a hidden room, and victory / game-over screens.
 
 ## Story and goal
@@ -17,6 +17,7 @@ door, destroy Patient Zero in the lower block and leave through the green door.
 | Mission | `Lvl_Game`: lift -> corridor -> west room -> main hall (pistol crate, walkers) -> security post (the chief drops the key card) -> red door -> boss arena -> green exit door |
 | Victory | exit trigger -> ending text -> **MISSION COMPLETE** screen with **RESTART** and **MAIN MENU** |
 | Defeat | health reaches zero -> death animation -> **YOU DIED** screen with **RESTART** and **MAIN MENU** |
+| Pause | **Esc** or **P** during the mission: **RESUME**, **MAIN MENU**, **QUIT** |
 
 ## HUD
 
@@ -27,8 +28,7 @@ door, destroy Patient Zero in the lower block and leave through the green door.
 | Bottom right | weapon name, rounds in the magazine / spare magazines, and the item counts: Medkit [H], Flashbang [G], Drink [Q] |
 | Centre | the aim dot (only while aiming): it marks where the shot lands |
 
-Low health also shows as a red vignette at the screen edges. There is no pause menu: a mission ends on the victory or
-game-over screen (**MAIN MENU** from there), and **QUIT** is in the main menu.
+Low health also shows as a red vignette at the screen edges.
 
 Optional: shoot the orange crate on top of the cube stack (from a few steps back, so the stack does not cover it) to open a
 hidden supply room; the rifle crate is in the south-east area.
@@ -57,6 +57,7 @@ hidden supply room; the rifle crate is in the south-east area.
 | E | interact: weapon crate, item pickup, key card |
 | H / G / Q | medkit / flashbang (stuns near enemies, lures far ones) / energy drink |
 | Tab (hold) | inspect carried items on the character; right mouse orbits the camera |
+| Esc / P | pause menu: Resume, Main Menu, Quit |
 
 ## Enemies and AI
 

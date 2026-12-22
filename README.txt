@@ -35,6 +35,7 @@ CONTROLS
   Tab (hold)      inspect the body: hover / click carried items, Use / Drop;
                   hold the right mouse button and move the mouse to orbit the camera
                   (radio, grenades and medkit bags are on the back)
+  Esc / P         pause menu: Resume, Main Menu, Quit
 
 GOAL
   Vault-7 went silent. Find the security chief's key card, open the red door, destroy
@@ -45,6 +46,7 @@ GAME FLOW
   Main menu (Lvl_MainMenu): PLAY starts the mission, QUIT closes the game.
   Mission (Lvl_Game). Victory: the MISSION COMPLETE screen. Defeat: the YOU DIED screen.
   Both end screens have RESTART and MAIN MENU.
+  Esc or P during the mission opens the pause menu (RESUME, MAIN MENU, QUIT).
   In the editor the project opens on Lvl_Game, so Play starts the mission directly; open
   Content/Levels/Lvl_MainMenu and press Play to start from the menu. A packaged build always
   starts in the menu.
